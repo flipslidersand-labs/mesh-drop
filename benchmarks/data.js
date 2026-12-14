@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796062065936,
+  "lastUpdate": 1797271166388,
   "repoUrl": "https://github.com/flipslidersand-labs/mesh-drop",
   "entries": {
     "Benchmark": [
@@ -21648,6 +21648,786 @@ window.BENCHMARK_DATA = {
             "value": 26,
             "unit": "allocs/op",
             "extra": "3139 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "205122478+flipslidersand@users.noreply.github.com",
+            "name": "flipslidersand",
+            "username": "flipslidersand"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5bf2b25a80d2af058e1704badd98c9e362debecf",
+          "message": "Merge pull request #24 from flipslidersand-labs/staging\n\nchore(merge-queue): promote staging",
+          "timestamp": "2026-12-15T02:55:41+09:00",
+          "tree_id": "39caca694b4f1e6681cb18a197d6f072e749bfd0",
+          "url": "https://github.com/flipslidersand-labs/mesh-drop/commit/5bf2b25a80d2af058e1704badd98c9e362debecf"
+        },
+        "date": 1797271164923,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB",
+            "value": 3473,
+            "unit": "ns/op\t 294.88 MB/s\t      32 B/op\t       3 allocs/op",
+            "extra": "339267 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - ns/op",
+            "value": 3473,
+            "unit": "ns/op",
+            "extra": "339267 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - MB/s",
+            "value": 294.88,
+            "unit": "MB/s",
+            "extra": "339267 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - B/op",
+            "value": 32,
+            "unit": "B/op",
+            "extra": "339267 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "339267 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB",
+            "value": 3458,
+            "unit": "ns/op\t 296.10 MB/s\t      33 B/op\t       3 allocs/op",
+            "extra": "341372 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - ns/op",
+            "value": 3458,
+            "unit": "ns/op",
+            "extra": "341372 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - MB/s",
+            "value": 296.1,
+            "unit": "MB/s",
+            "extra": "341372 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - B/op",
+            "value": 33,
+            "unit": "B/op",
+            "extra": "341372 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "341372 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB",
+            "value": 3526,
+            "unit": "ns/op\t 290.40 MB/s\t      33 B/op\t       3 allocs/op",
+            "extra": "346362 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - ns/op",
+            "value": 3526,
+            "unit": "ns/op",
+            "extra": "346362 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - MB/s",
+            "value": 290.4,
+            "unit": "MB/s",
+            "extra": "346362 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - B/op",
+            "value": 33,
+            "unit": "B/op",
+            "extra": "346362 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1KB - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "346362 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB",
+            "value": 24767,
+            "unit": "ns/op\t 661.54 MB/s\t      36 B/op\t       3 allocs/op",
+            "extra": "48208 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - ns/op",
+            "value": 24767,
+            "unit": "ns/op",
+            "extra": "48208 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - MB/s",
+            "value": 661.54,
+            "unit": "MB/s",
+            "extra": "48208 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - B/op",
+            "value": 36,
+            "unit": "B/op",
+            "extra": "48208 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "48208 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB",
+            "value": 24984,
+            "unit": "ns/op\t 655.79 MB/s\t      36 B/op\t       3 allocs/op",
+            "extra": "48199 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - ns/op",
+            "value": 24984,
+            "unit": "ns/op",
+            "extra": "48199 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - MB/s",
+            "value": 655.79,
+            "unit": "MB/s",
+            "extra": "48199 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - B/op",
+            "value": 36,
+            "unit": "B/op",
+            "extra": "48199 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "48199 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB",
+            "value": 24852,
+            "unit": "ns/op\t 659.26 MB/s\t      33 B/op\t       3 allocs/op",
+            "extra": "48490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - ns/op",
+            "value": 24852,
+            "unit": "ns/op",
+            "extra": "48490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - MB/s",
+            "value": 659.26,
+            "unit": "MB/s",
+            "extra": "48490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - B/op",
+            "value": 33,
+            "unit": "B/op",
+            "extra": "48490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/16KB - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "48490 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB",
+            "value": 86665,
+            "unit": "ns/op\t 756.20 MB/s\t      83 B/op\t       6 allocs/op",
+            "extra": "13858 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - ns/op",
+            "value": 86665,
+            "unit": "ns/op",
+            "extra": "13858 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - MB/s",
+            "value": 756.2,
+            "unit": "MB/s",
+            "extra": "13858 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - B/op",
+            "value": 83,
+            "unit": "B/op",
+            "extra": "13858 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "13858 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB",
+            "value": 86513,
+            "unit": "ns/op\t 757.52 MB/s\t      69 B/op\t       6 allocs/op",
+            "extra": "13750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - ns/op",
+            "value": 86513,
+            "unit": "ns/op",
+            "extra": "13750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - MB/s",
+            "value": 757.52,
+            "unit": "MB/s",
+            "extra": "13750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - B/op",
+            "value": 69,
+            "unit": "B/op",
+            "extra": "13750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "13750 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB",
+            "value": 86811,
+            "unit": "ns/op\t 754.93 MB/s\t      88 B/op\t       6 allocs/op",
+            "extra": "13832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - ns/op",
+            "value": 86811,
+            "unit": "ns/op",
+            "extra": "13832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - MB/s",
+            "value": 754.93,
+            "unit": "MB/s",
+            "extra": "13832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - B/op",
+            "value": 88,
+            "unit": "B/op",
+            "extra": "13832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/64KB - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "13832 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB",
+            "value": 355008,
+            "unit": "ns/op\t 738.42 MB/s\t     256 B/op\t      15 allocs/op",
+            "extra": "3414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - ns/op",
+            "value": 355008,
+            "unit": "ns/op",
+            "extra": "3414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - MB/s",
+            "value": 738.42,
+            "unit": "MB/s",
+            "extra": "3414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - B/op",
+            "value": 256,
+            "unit": "B/op",
+            "extra": "3414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "3414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB",
+            "value": 354462,
+            "unit": "ns/op\t 739.56 MB/s\t     256 B/op\t      15 allocs/op",
+            "extra": "3411 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - ns/op",
+            "value": 354462,
+            "unit": "ns/op",
+            "extra": "3411 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - MB/s",
+            "value": 739.56,
+            "unit": "MB/s",
+            "extra": "3411 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - B/op",
+            "value": 256,
+            "unit": "B/op",
+            "extra": "3411 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "3411 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB",
+            "value": 349000,
+            "unit": "ns/op\t 751.13 MB/s\t     270 B/op\t      15 allocs/op",
+            "extra": "3565 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - ns/op",
+            "value": 349000,
+            "unit": "ns/op",
+            "extra": "3565 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - MB/s",
+            "value": 751.13,
+            "unit": "MB/s",
+            "extra": "3565 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - B/op",
+            "value": 270,
+            "unit": "B/op",
+            "extra": "3565 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/256KB - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "3565 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB",
+            "value": 1404009,
+            "unit": "ns/op\t 746.84 MB/s\t    1936 B/op\t      51 allocs/op",
+            "extra": "849 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - ns/op",
+            "value": 1404009,
+            "unit": "ns/op",
+            "extra": "849 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - MB/s",
+            "value": 746.84,
+            "unit": "MB/s",
+            "extra": "849 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - B/op",
+            "value": 1936,
+            "unit": "B/op",
+            "extra": "849 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - allocs/op",
+            "value": 51,
+            "unit": "allocs/op",
+            "extra": "849 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB",
+            "value": 1399157,
+            "unit": "ns/op\t 749.43 MB/s\t    1971 B/op\t      51 allocs/op",
+            "extra": "828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - ns/op",
+            "value": 1399157,
+            "unit": "ns/op",
+            "extra": "828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - MB/s",
+            "value": 749.43,
+            "unit": "MB/s",
+            "extra": "828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - B/op",
+            "value": 1971,
+            "unit": "B/op",
+            "extra": "828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - allocs/op",
+            "value": 51,
+            "unit": "allocs/op",
+            "extra": "828 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB",
+            "value": 1394174,
+            "unit": "ns/op\t 752.11 MB/s\t    2036 B/op\t      51 allocs/op",
+            "extra": "836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - ns/op",
+            "value": 1394174,
+            "unit": "ns/op",
+            "extra": "836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - MB/s",
+            "value": 752.11,
+            "unit": "MB/s",
+            "extra": "836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - B/op",
+            "value": 2036,
+            "unit": "B/op",
+            "extra": "836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite/1MB - allocs/op",
+            "value": 51,
+            "unit": "allocs/op",
+            "extra": "836 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead",
+            "value": 86974,
+            "unit": "ns/op\t 753.51 MB/s\t      79 B/op\t       6 allocs/op",
+            "extra": "13796 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - ns/op",
+            "value": 86974,
+            "unit": "ns/op",
+            "extra": "13796 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - MB/s",
+            "value": 753.51,
+            "unit": "MB/s",
+            "extra": "13796 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - B/op",
+            "value": 79,
+            "unit": "B/op",
+            "extra": "13796 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "13796 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead",
+            "value": 87875,
+            "unit": "ns/op\t 745.79 MB/s\t      73 B/op\t       6 allocs/op",
+            "extra": "13825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - ns/op",
+            "value": 87875,
+            "unit": "ns/op",
+            "extra": "13825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - MB/s",
+            "value": 745.79,
+            "unit": "MB/s",
+            "extra": "13825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - B/op",
+            "value": 73,
+            "unit": "B/op",
+            "extra": "13825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "13825 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead",
+            "value": 86959,
+            "unit": "ns/op\t 753.64 MB/s\t      78 B/op\t       6 allocs/op",
+            "extra": "13731 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - ns/op",
+            "value": 86959,
+            "unit": "ns/op",
+            "extra": "13731 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - MB/s",
+            "value": 753.64,
+            "unit": "MB/s",
+            "extra": "13731 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - B/op",
+            "value": 78,
+            "unit": "B/op",
+            "extra": "13731 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamRead - allocs/op",
+            "value": 6,
+            "unit": "allocs/op",
+            "extra": "13731 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake",
+            "value": 970264,
+            "unit": "ns/op\t   26092 B/op\t     321 allocs/op",
+            "extra": "1233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - ns/op",
+            "value": 970264,
+            "unit": "ns/op",
+            "extra": "1233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - B/op",
+            "value": 26092,
+            "unit": "B/op",
+            "extra": "1233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - allocs/op",
+            "value": 321,
+            "unit": "allocs/op",
+            "extra": "1233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake",
+            "value": 965251,
+            "unit": "ns/op\t   26072 B/op\t     321 allocs/op",
+            "extra": "1228 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - ns/op",
+            "value": 965251,
+            "unit": "ns/op",
+            "extra": "1228 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - B/op",
+            "value": 26072,
+            "unit": "B/op",
+            "extra": "1228 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - allocs/op",
+            "value": 321,
+            "unit": "allocs/op",
+            "extra": "1228 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake",
+            "value": 944246,
+            "unit": "ns/op\t   26075 B/op\t     321 allocs/op",
+            "extra": "1233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - ns/op",
+            "value": 944246,
+            "unit": "ns/op",
+            "extra": "1233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - B/op",
+            "value": 26075,
+            "unit": "B/op",
+            "extra": "1233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseHandshake - allocs/op",
+            "value": 321,
+            "unit": "allocs/op",
+            "extra": "1233 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey",
+            "value": 1358,
+            "unit": "ns/op\t    1409 B/op\t      19 allocs/op",
+            "extra": "749605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - ns/op",
+            "value": 1358,
+            "unit": "ns/op",
+            "extra": "749605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - B/op",
+            "value": 1409,
+            "unit": "B/op",
+            "extra": "749605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "749605 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey",
+            "value": 1366,
+            "unit": "ns/op\t    1409 B/op\t      19 allocs/op",
+            "extra": "792746 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - ns/op",
+            "value": 1366,
+            "unit": "ns/op",
+            "extra": "792746 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - B/op",
+            "value": 1409,
+            "unit": "B/op",
+            "extra": "792746 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "792746 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey",
+            "value": 1358,
+            "unit": "ns/op\t    1409 B/op\t      19 allocs/op",
+            "extra": "759888 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - ns/op",
+            "value": 1358,
+            "unit": "ns/op",
+            "extra": "759888 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - B/op",
+            "value": 1409,
+            "unit": "B/op",
+            "extra": "759888 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDeriveChunkStreamKey - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "759888 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel",
+            "value": 15651,
+            "unit": "ns/op\t      37 B/op\t       3 allocs/op",
+            "extra": "75242 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - ns/op",
+            "value": 15651,
+            "unit": "ns/op",
+            "extra": "75242 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - B/op",
+            "value": 37,
+            "unit": "B/op",
+            "extra": "75242 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "75242 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel",
+            "value": 15701,
+            "unit": "ns/op\t      39 B/op\t       3 allocs/op",
+            "extra": "75580 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - ns/op",
+            "value": 15701,
+            "unit": "ns/op",
+            "extra": "75580 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - B/op",
+            "value": 39,
+            "unit": "B/op",
+            "extra": "75580 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "75580 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel",
+            "value": 15701,
+            "unit": "ns/op\t      39 B/op\t       3 allocs/op",
+            "extra": "75457 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - ns/op",
+            "value": 15701,
+            "unit": "ns/op",
+            "extra": "75457 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - B/op",
+            "value": 39,
+            "unit": "B/op",
+            "extra": "75457 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNoiseStreamWrite_Parallel - allocs/op",
+            "value": 3,
+            "unit": "allocs/op",
+            "extra": "75457 times\n4 procs"
           }
         ]
       }
