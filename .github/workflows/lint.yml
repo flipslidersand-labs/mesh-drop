@@ -28,7 +28,8 @@ jobs:
 
       - uses: golangci/golangci-lint-action@v9
         with:
-          version: latest
+          # latest だと新しい版でルールが変わり、無関係な PR が落ちる。版は意図して上げる。
+          version: v2.15.0
           only-new-issues: true
 
   dependabot-labels:
