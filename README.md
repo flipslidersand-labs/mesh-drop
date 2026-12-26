@@ -14,6 +14,16 @@ meshdrop receive --pipe > out.tar.gz
 meshdrop send ./mydir/                  # directory: whole folder transfer
 ```
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: Encrypted file transfer over LAN or the internet, resume and a web UI are in place. The last feature was added on 2026-11-08; now mostly dependency updates.
+- Next: No new features are planned. A pull request to pin the lint version in CI is open (#17).
+
+- 更新日: 2026-12-26
+- 段階: LAN やインターネット越しの暗号化ファイル転送、中断からの再開、Web 画面がある。機能の追加は 2026-11-08 が最後で、今は依存更新が中心。
+- 次にやること: 決まった機能追加の予定はない。CI の lint の版を固定する PR #17 が残っている。
+
 ## Features
 
 | Feature                | Detail                                                     |
