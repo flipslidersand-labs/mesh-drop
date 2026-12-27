@@ -24,6 +24,11 @@ meshdrop send ./mydir/                  # directory: whole folder transfer
 - 段階: LAN やインターネット越しの暗号化ファイル転送、中断からの再開、Web 画面がある。機能の追加は 2026-11-08 が最後で、今は依存更新が中心。
 - 次にやること: 決まった機能追加の予定はない。CI の lint の版を固定する PR #17 が残っている。
 
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## Features
 
 | Feature                | Detail                                                     |
